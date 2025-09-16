@@ -1,0 +1,32 @@
+{
+  "name": "pharm/wms-starter",
+  "type": "project",
+  "description": "Pharmacy Warehouse Management System \u2014 Laravel starter with role-based dashboards.",
+  "require": {
+    "php": "^8.2",
+    "laravel/framework": "^11.0",
+    "laravel/sanctum": "^4.0",
+    "spatie/laravel-permission": "*"
+  },
+  "require-dev": {
+    "laravel/breeze": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    },
+    "files": []
+  },
+  "scripts": {
+    "post-autoload-dump": [
+      "@php artisan package:discover --ansi"
+    ]
+  },
+  "extra": {
+    "laravel": {
+      "dont-discover": []
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
